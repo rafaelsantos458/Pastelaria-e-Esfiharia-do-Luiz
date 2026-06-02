@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&family=Outfit:wght@600;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Base style elements with Bold Typography foundations */
+body {
+  font-family: var(--font-sans);
+  background-color: #FAFAFA;
+  color: #000000;
+}
+
+/* Chunky brutalist and high-impact visual design elements */
+h1, h2, h3, h4, .brand-font {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+
+/* Styled utility categories to support heavy McDonald's and fast-food branding */
+.bold-header-main {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 950;
+  text-transform: uppercase;
+  font-style: italic;
+  letter-spacing: -0.05em;
+  transform: skewX(-30);
+}
+
+.bold-card-shadow {
+  border: 3px solid #000000;
+  box-shadow: 4px 4px 0px 0px #EA580C; /* Detail orange shadow! */
+  transition: all 0.15s ease-in-out;
+}
+
+.bold-card-shadow:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px #000000; /* Hover shadow pure black */
+}
+
+.bold-button-heavy {
+  border: 3px solid #000000;
+  box-shadow: 3px 3px 0px 0px #000000;
+  text-transform: uppercase;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  transition: all 0.1s ease-in-out;
+}
+
+.bold-button-heavy:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px 0px #EA580C; /* Detail orange! */
+}
+
+/* Custom fade-in and slide-up animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Scrollbar styling helpers */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Pastelaria e Esfiharia do Luiz",
+  "description": "Sistema de contingência operacional e backup para recebimento de pedidos online da Pastelaria e Esfiharia do Luiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
